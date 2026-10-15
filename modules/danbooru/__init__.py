@@ -14,6 +14,7 @@ from core.server import build_shell
 
 class DanbooruModule(Module):
     name = "Danbooru"
+    version = "1.0.1"
     icon = "\U0001F3F7"  # 🏷
     description = "Danbooru tag lookup, prompt building, checking, random prompts, and optional ONNX auto-tagging."
     order = 35
