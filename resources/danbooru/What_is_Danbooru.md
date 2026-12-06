@@ -57,15 +57,15 @@ The Danbooru Toolkit helps you use tags without memorizing exact spellings.
 
 ### Lookup
 
-Search the tag database. Use this to find correct tag names, categories, and frequency.
+Search the tag database by tag or alias. Use this to find correct tag names, categories, and how many posts use them.
 
 ### Builder
 
-Build a comma-separated prompt from selected tags.
+Build a comma-separated prompt from selected tags. Drag tags into order, give a tag a weight, and save prompts as favorites.
 
 ### Checker
 
-Paste an existing prompt and check which tags are known or unknown.
+Paste an existing prompt and see which tags are known, unknown, repeated or rare. Weights, LoRA and `BREAK` are left alone.
 
 ### Random
 
@@ -75,6 +75,8 @@ Generate prompts from editable tag pools.
 
 Analyze an image with the optional ONNX model and turn predictions into tags.
 
+The **Output** switch at the top decides how tags are written everywhere: with underscores or spaces, and with escaped parentheses (`\(` and `\)`) for generators that read plain parentheses as weights.
+
 ---
 
 ## Practical workflow
@@ -83,23 +85,23 @@ For a new prompt:
 
 1. Search tags in **Lookup**.
 2. Add useful tags to **Builder**.
-3. Arrange the prompt in a sensible order.
+3. Arrange the prompt in a sensible order (**Sort** does this for you).
 4. Copy it into your generator.
 
 For cleaning an existing prompt:
 
 1. Paste it into **Checker**.
 2. Normalize the prompt.
-3. Review unknown tags.
-4. Replace or remove anything that does not belong.
+3. Review unknown tags and accept a suggestion, or use **Fix all**.
+4. Remove duplicates and anything that does not belong.
 
 For extracting tags from an image:
 
 1. Open **Auto-Tag**.
-2. Load the model.
-3. Drop an image.
-4. Analyze it.
-5. Send useful tags to Builder or Checker.
+2. Drop, choose or paste an image.
+3. Analyze it (the model loads the first time).
+4. Move the threshold and click tags you do not want.
+5. Copy the tags or send them to Builder or Checker.
 
 ---
 
